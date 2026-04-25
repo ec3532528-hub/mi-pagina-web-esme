@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lux Jewelry</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #e6d6ff, #c8a2ff);
+            color: #2c2c2c;
+        }
+
+        header, .card, .hero {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+        }
+
+        header {
+            margin: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #6a0dad;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        #carrito {
+            margin-left: 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+            margin: 20px;
+            animation: fadeIn 2s ease;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            color: #4b0082;
+        }
+
+        .productos {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .grid {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            padding: 20px;
+            width: 220px;
+            transition: 0.4s;
+            text-align: center;
+        }
+
+        /* Espacio donde iría la imagen */
+        .placeholder {
+            width: 100%;
+            height: 150px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #d8b4fe, #c084fc);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 0 25px #b57edc;
+        }
+
+        button {
+            background: #b57edc;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            margin-top: 10px;
+            border-radius: 8px;
+        }
+
+        button:hover {
+            background: gold;
+            color: black;
+        }
+
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            font-size: 25px;
+            padding: 15px;
+            border-radius: 50%;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(30px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Lux Jewelry</h1>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Colección</a>
+        <a href="#">Contacto</a>
+        <span id="carrito">🛒 0</span>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Elegancia en cada detalle</h2>
+    <p>Joyas que reflejan tu esencia</p>
+</section>
+
+<section class="productos">
+    <h2>Colección Premium</h2>
+    <div class="grid">
+
+        <div class="card">
+            <div class="placeholder"><img src="anillo plata.jpg"></div>
+            <h3>Anillo Aurora</h3>
+            <p>$1200 MXN</p>
+            <button onclick="agregarCarrito()">Agregar</button>
+        </div>
+
+        <div class="card">
+            <div class="placeholder"><img src="collar.jpg"></div>
+            <h3>Collar Imperial</h3>
+            <p>$950 MXN</p>
+            <button onclick="agregarCarrito()">Agregar</button>
+        </div>
+
+        <div class="card">
+            <div class="placeholder"><img src="pulsera 2.jpg"></div>
+            <h3>Pulsera Élite</h3>
+            <p>$700 MXN</p>
+            <button onclick="agregarCarrito()">Agregar</button>
+        </div>
+
+        <div class="card">
+            <div class="placeholder"><img src="aretes.jpg"></div>
+            <h3>Aretes Diamante Royal</h3>
+            <p>$1800 MXN</p>
+            <button onclick="agregarCarrito()">Agregar</button>
+        </div>
+
+        <div class="card">
+            <div class="placeholder"><img src="collar perlas.jpg"></div>
+            <h3>Collar Perla Clásica</h3>
+            <p>$1500 MXN</p>
+            <button onclick="agregarCarrito()">Agregar</button>
+        </div>
+
+        <div class="card">
+            <div class="placeholder"><img src="anillo azul.jpg"></div>
+            <h3>Anillo Zafiro Lux</h3>
+            <p>$1350 MXN</p>
+            <button onclick="agregarCarrito()">Agregar</button>
+        </div>
+
+        <div class="card">
+            <div class="placeholder"><img src="pulsera.jpg"></div>
+            <h3>Pulsera Oro Rosa Deluxe</h3>
+            <p>$1100 MXN</p>
+            <button onclick="agregarCarrito()">Agregar</button>
+        </div>
+
+        <div class="card">
+            <div class="placeholder"><img src="aretes2.jpg"></div>
+            <h3>Aretes Minimal Chic</h3>
+            <p>$650 MXN</p>
+            <button onclick="agregarCarrito()">Agregar</button>
+        </div>
+
+        <div class="card">
+            <div class="placeholder"><img src="collar corazon.jpg"></div>
+            <h3>Collar Corazón Elegance</h3>
+            <p>$850 MXN</p>
+            <button onclick="agregarCarrito()">Agregar</button>
+        </div>
+
+    </div>
+</section>
+
+<a href="https://wa.me/5210000000000" class="whatsapp">💬</a>
+
+<footer>
+    <p>© 2026 Lux Jewelry</p>
+</footer>
+
+<script>
+let contador = 0;
+
+function agregarCarrito() {
+    contador++;
+    document.getElementById("carrito").innerText = "🛒 " + contador;
+}
+</script>
+
+</body>
+</html>
